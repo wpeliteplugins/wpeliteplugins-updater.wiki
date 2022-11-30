@@ -27,8 +27,8 @@ Once you have activated your product, you've be able to update your product via 
 ## Common Issues
 Common issues with the WPElitePlugins Updater may include:
 
-## WPElitePlugins Updater itself isn't updating.
+### WPElitePlugins Updater itself isn't updating.
 This could be your server blocking connections to wpeliteplugins.com via a firewall of sorts. The best solution is to check with your web host.
 
-## My updates aren't showing.
+### My updates aren't showing.
 Either you haven't activated a license key, or the server is blocking the connection. This could be your server blocking connections to wpeliteplugins.co.in via a firewall of sorts. The best solution is to check with your web host.
